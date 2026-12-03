@@ -8,11 +8,12 @@
 		"login": "wrangler login",
 		"login-no-browser": "wrangler login --browser false",
 		"cf-typegen": "wrangler types --env-interface CloudflareBindings",
-		"format": "oxfmt",
-		"lint": "oxlint",
-		"check": "oxfmt && oxlint --fix",
+		"format": "bun fmt",
+		"lint": "bun check --no-script",
+		"check": "bun fmt && bun check --no-script",
 		"rate-limit-test-error": "bun script/rate-limit-test-error.ts",
-		"rate-limit-test-success": "bun script/rate-limit-test-success.ts"
+		"rate-limit-test-success": "bun script/rate-limit-test-success.ts",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"dependencies": {
 		"hono": "^4.13.21"
