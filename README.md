@@ -9,8 +9,10 @@ bun audit
 
 # 開発
 bun run dev
-bun run cf-typegen # wrangler.jsoncを編集したら実行
 bun test
+
+# wrangler.jsoncを編集したら実行
+bun run cf-typegen
 
 # ログイン
 bun run login
