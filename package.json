@@ -16,10 +16,10 @@
 		"lint-tsc": "tsc --noEmit"
 	},
 	"dependencies": {
-		"hono": "^4.13.24"
+		"hono": "^5.0.5"
 	},
 	"devDependencies": {
-		"bun-types": "^1.4.5",
-		"wrangler": "^4.172.1"
+		"bun-types": "^1.5.0",
+		"wrangler": "^4.177.0"
 	}
 }
